@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MotoLog</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>MotoLog</h1>
+      <p>Motorcycle management dashboard</p>
+    </header>
+
+    <main>
+      <div class="page-heading">
+        <div>
+          <p>OVERVIEW</p>
+          <h2>Your Garage</h2>
+        </div>
+      </div>
+      <section class="bike-card">
+        <h2>My Motorcycle</h2>
+        <h3 id="bike-name">My Motorcycle</h3>
+        <p id="bike-details">Add your motorcycle details</p>
+        <form id="bike-form">
+          <label for="brand-input">BRAND</label>
+          <select id="brand-input">
+            <option value="">Choose brand</option>
+            <option value="Rieju">Rieju</option>
+            <option value="Yamaha">Yamaha</option>
+            <option value="KTM">KTM</option>
+            <option value="Honda">Honda</option>
+            <option value="Suzuki">Suzuki</option>
+            <option value="Kawasaki">Kawasaki</option>
+            <option value="Aprilia">Aprilia</option>
+            <option value="Beta">Beta</option>
+          </select>
+
+          <label for="model-input">MODEL</label>
+          <select id="model-input" disabled>
+            <option value="">Choose model</option>
+          </select>
+
+          <label for="year-input">YEAR</label>
+          <input type="number" id="year-input" placeholder="e.g. 2017" />
+
+          <label for="engine-input">ENGINE</label>
+          <input type="text" id="engine-input" readonly />
+        </form>
+        <button type="button" id="reset-bike">Reset Bike</button>
+        <button type="submit">Save Bike</button>
+      </section>
+
+      <section class="stats">
+        <div class="card">
+          <h3>Current Mileage</h3>
+          <p>12,450 km</p>
+        </div>
+
+        <div class="card">
+          <h3>Total Expenses</h3>
+          <p>0 PLN</p>
+        </div>
+
+        <div class="card">
+          <h3>Next Service</h3>
+          <p>500 km</p>
+        </div>
+      </section>
+
+      <section class="maintenance">
+        <h2>Maintenance History</h2>
+        <p>No maintenance records yet.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
